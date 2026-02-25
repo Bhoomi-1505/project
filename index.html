@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bhoomi Devnani | Premium Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        @theme {
+            --font-display: 'Inter', sans-serif;
+        }
+        :root {
+            --primary: #4f46e5;
+            --bg-dark: #020617;
+        }
+        .glass-nav {
+            background: rgba(2, 6, 23, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-badge {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glass-badge:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: var(--primary);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4f46e5",
+                        "slate-950": "#020617",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-slate-950 font-display text-white selection:bg-primary/30">
+<nav class="fixed top-0 left-0 right-0 z-50 glass-nav">
+<div class="max-w-[1280px] mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="text-2xl font-black tracking-tighter text-white">BHOOMI<span class="text-primary">.</span></span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#works">Works</a>
+<a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#about">About</a>
+<a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#experience">Journey</a>
+<a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#contact">Contact</a>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-full text-sm font-bold transition-all">
+                    Let's Talk
+                </button>
+</div>
+</div>
+</nav>
+<main>
+<section class="min-h-screen flex items-center pt-20 bg-slate-950 relative overflow-hidden">
+<div class="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-blue-500/5 rounded-full blur-[100px]"></div>
+<div class="max-w-[1280px] mx-auto px-6 w-full relative z-10">
+<div class="flex flex-col items-center text-center space-y-12">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+                        Available for Work
+                    </div>
+<div class="max-w-5xl">
+<h1 class="text-6xl md:text-[7rem] font-black leading-[0.9] tracking-tighter mb-8">
+                            Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-slate-500">Bhoomi</span>
+</h1>
+<p class="text-xl md:text-2xl text-slate-400 max-w-2xl mx-auto leading-relaxed font-medium">
+                            A digital architect specializing in building premium interfaces and seamless user experiences with modern technologies.
+                        </p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-6 pt-4">
+<a class="bg-white text-slate-950 px-10 py-5 rounded-full text-lg font-bold transition-transform hover:scale-105 active:scale-95 shadow-xl shadow-white/5" href="#works">
+                            View Projects
+                        </a>
+<a class="text-white hover:text-primary transition-colors flex items-center gap-2 font-bold px-8 py-5" href="#contact">
+                            Contact Me <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-slate-950" id="works">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-6">
+<div class="space-y-4">
+<h2 class="text-4xl md:text-5xl font-black">Featured Projects</h2>
+<p class="text-slate-400 text-lg">Pushing boundaries with code and creativity.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="group">
+<div class="relative aspect-[16/10] rounded-[2.5rem] overflow-hidden bg-slate-900 border border-white/5 mb-8">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBmm5_YrBRZlVJB4uWSGlJYsXBaDf8ETDHLDrd0_FoDQwApNhJD8Rj0WsG3_5Lhl6cg38HsFtqwbYJiWya27GHn2nHAcF_s_E6zcIziV9WxgF_-gp5_tG2FYNKoSd2QdC9mcaeuTpVa06UCyXJa06HBBjfAxjY3Nc02b_Bu5I_1iyk4QS0P0LJ0VYbo4wK0wCR1AEr1YXEhTRIwXG-Bocd6vufUaBdC0gHwsRBI_p12bbtam9MmutQJd3SceFlBsVUR8DEtDGbmrgE');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="bg-white text-slate-950 px-8 py-3 rounded-full font-bold">Explore Project</div>
+</div>
+</div>
+<div class="px-2">
+<div class="flex items-center gap-3 mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-widest">Web Application</span>
+</div>
+<h3 class="text-2xl font-bold mb-2">Netflix Experience Clone</h3>
+<p class="text-slate-400 leading-relaxed">A high-fidelity streaming interface built with React and Tailwind, featuring complex state management and dynamic video previews.</p>
+</div>
+</div>
+<div class="group">
+<div class="relative aspect-[16/10] rounded-[2.5rem] overflow-hidden bg-slate-900 border border-white/5 mb-8">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCMnwQA2gzmrNMYXZMd534A4_uE0vb9ZMnoRt5rxSfDBMP6QZ1KtvqzEF_5WGMOi5vP3pTCq10OMB1Qat6TlFXIlLQzmnnZb4riRHvwRCBJzOQg-k0I6x6-tb4ScSmNg7_5SylVnm0egPQ15EB1pH38ItBChVtSmN-5cZtOm3TvIGY7du2YWg_nF8krkIUkEb2q8hq5dLRJ2sGY1OKJwpFxhyq7qSTo46dSUGQdDG5un1oEyT8r6Nrj2p2w_7AOLVx5bcB46SYGUoY');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="bg-white text-slate-950 px-8 py-3 rounded-full font-bold">Explore Project</div>
+</div>
+</div>
+<div class="px-2">
+<div class="flex items-center gap-3 mb-3">
+<span class="text-xs font-bold text-primary uppercase tracking-widest">Digital Design</span>
+</div>
+<h3 class="text-2xl font-bold mb-2">Premium Portfolio System</h3>
+<p class="text-slate-400 leading-relaxed">Minimalist design system focused on typography and white space, designed for creative professionals who value precision.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-slate-950/50" id="about">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-24 items-center">
+<div class="space-y-8">
+<h2 class="text-4xl md:text-5xl font-black">Crafting digital products with modern tools.</h2>
+<p class="text-lg text-slate-400 leading-relaxed">
+                            I focus on building performant, accessible, and beautiful web experiences. My workflow is driven by a deep understanding of frontend architecture and a sharp eye for visual details.
+                        </p>
+<div class="flex gap-12 pt-4">
+<div>
+<p class="text-4xl font-black text-primary">04+</p>
+<p class="text-sm text-slate-500 font-bold uppercase mt-2">Years Exp.</p>
+</div>
+<div>
+<p class="text-4xl font-black text-primary">20+</p>
+<p class="text-sm text-slate-500 font-bold uppercase mt-2">Success Stories</p>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-xl font-bold mb-10 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">terminal</span>
+                            Core Tech Stack
+                        </h3>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+<div class="glass-badge p-4 rounded-2xl flex flex-col gap-3 transition-all duration-300">
+<span class="material-symbols-outlined text-primary">code</span>
+<span class="font-bold">Next.js</span>
+</div>
+<div class="glass-badge p-4 rounded-2xl flex flex-col gap-3 transition-all duration-300">
+<span class="material-symbols-outlined text-primary">style</span>
+<span class="font-bold">Tailwind</span>
+</div>
+<div class="glass-badge p-4 rounded-2xl flex flex-col gap-3 transition-all duration-300">
+<span class="material-symbols-outlined text-primary">javascript</span>
+<span class="font-bold">TypeScript</span>
+</div>
+<div class="glass-badge p-4 rounded-2xl flex flex-col gap-3 transition-all duration-300">
+<span class="material-symbols-outlined text-primary">database</span>
+<span class="font-bold">Prisma</span>
+</div>
+<div class="glass-badge p-4 rounded-2xl flex flex-col gap-3 transition-all duration-300">
+<span class="material-symbols-outlined text-primary">animation</span>
+<span class="font-bold">Framer</span>
+</div>
+<div class="glass-badge p-4 rounded-2xl flex flex-col gap-3 transition-all duration-300">
+<span class="material-symbols-outlined text-primary">cloud</span>
+<span class="font-bold">Vercel</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-slate-950" id="experience">
+<div class="max-w-[800px] mx-auto px-6">
+<h2 class="text-4xl font-black mb-20 text-center">My Journey</h2>
+<div class="relative">
+<div class="absolute left-0 md:left-1/2 md:-ml-0.5 w-0.5 h-full bg-gradient-to-b from-primary via-slate-800 to-transparent"></div>
+<div class="space-y-16">
+<div class="relative flex flex-col md:flex-row md:justify-between items-start md:items-center w-full">
+<div class="hidden md:block w-[45%] text-right pr-12">
+<p class="text-sm font-bold text-primary">2023 — Present</p>
+</div>
+<div class="absolute left-[-5px] md:left-1/2 md:-ml-2.5 z-10 size-5 rounded-full bg-primary border-4 border-slate-950"></div>
+<div class="md:w-[45%] pl-12 md:pl-12">
+<p class="md:hidden text-sm font-bold text-primary mb-2">2023 — Present</p>
+<h3 class="text-xl font-bold">Lead Frontend Engineer</h3>
+<p class="text-slate-400 mt-1">Starlight Digital</p>
+<p class="mt-3 text-slate-500 text-sm leading-relaxed">Directing architectural decisions and building scalable React components for enterprise-level SaaS applications.</p>
+</div>
+</div>
+<div class="relative flex flex-col md:flex-row-reverse md:justify-between items-start md:items-center w-full">
+<div class="hidden md:block w-[45%] text-left pl-12">
+<p class="text-sm font-bold text-primary">2021 — 2023</p>
+</div>
+<div class="absolute left-[-5px] md:left-1/2 md:-ml-2.5 z-10 size-5 rounded-full bg-slate-700 border-4 border-slate-950"></div>
+<div class="md:w-[45%] pl-12 md:pr-12 md:text-right">
+<p class="md:hidden text-sm font-bold text-primary mb-2">2021 — 2023</p>
+<h3 class="text-xl font-bold">UI Developer</h3>
+<p class="text-slate-400 mt-1">Creative Cloud Agency</p>
+<p class="mt-3 text-slate-500 text-sm leading-relaxed">Specialized in pixel-perfect translations of complex designs into responsive and performant code.</p>
+</div>
+</div>
+<div class="relative flex flex-col md:flex-row md:justify-between items-start md:items-center w-full">
+<div class="hidden md:block w-[45%] text-right pr-12">
+<p class="text-sm font-bold text-primary">2019 — 2021</p>
+</div>
+<div class="absolute left-[-5px] md:left-1/2 md:-ml-2.5 z-10 size-5 rounded-full bg-slate-800 border-4 border-slate-950"></div>
+<div class="md:w-[45%] pl-12 md:pl-12">
+<p class="md:hidden text-sm font-bold text-primary mb-2">2019 — 2021</p>
+<h3 class="text-xl font-bold">Junior Web Designer</h3>
+<p class="text-slate-400 mt-1">Freelance Studio</p>
+<p class="mt-3 text-slate-500 text-sm leading-relaxed">Started the journey by crafting bespoke WordPress themes and static landing pages for local startups.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-slate-950" id="contact">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="bg-primary rounded-[3rem] p-8 md:p-16 flex flex-col lg:flex-row gap-16 items-center overflow-hidden relative shadow-2xl shadow-primary/20">
+<div class="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full -mr-32 -mt-32 blur-[100px]"></div>
+<div class="lg:w-1/2 space-y-10 relative z-10">
+<div class="space-y-4">
+<h2 class="text-5xl font-black text-white leading-tight">Let's create something iconic.</h2>
+<p class="text-primary-100/80 text-lg max-w-md">I'm currently accepting new projects and collaborations. Drop a line and let's get started.</p>
+</div>
+<div class="space-y-6">
+<div class="flex items-center gap-4 group">
+<div class="size-12 rounded-2xl bg-white/10 flex items-center justify-center text-white group-hover:bg-white group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-xs font-bold text-white/60 uppercase tracking-widest">Email me at</p>
+<p class="text-xl font-bold text-white">hello@bhoomi.dev</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="size-12 rounded-2xl bg-white/10 flex items-center justify-center text-white group-hover:bg-white group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">near_me</span>
+</div>
+<div>
+<p class="text-xs font-bold text-white/60 uppercase tracking-widest">Located in</p>
+<p class="text-xl font-bold text-white">San Francisco, CA</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 w-full relative z-10">
+<form class="bg-slate-950/20 backdrop-blur-xl border border-white/10 p-10 rounded-[2rem] space-y-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase text-white/70 ml-1">Full Name</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-2xl focus:ring-2 focus:ring-white focus:border-transparent py-4 px-6 text-white placeholder-white/30" placeholder="e.g. Alex Johnson" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase text-white/70 ml-1">Email Address</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-2xl focus:ring-2 focus:ring-white focus:border-transparent py-4 px-6 text-white placeholder-white/30" placeholder="alex@company.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase text-white/70 ml-1">Your Vision</label>
+<textarea class="w-full bg-white/5 border border-white/10 rounded-2xl focus:ring-2 focus:ring-white focus:border-transparent py-4 px-6 text-white placeholder-white/30 h-32" placeholder="Describe your project..."></textarea>
+</div>
+<button class="w-full bg-white text-primary hover:bg-slate-100 font-black py-5 rounded-2xl transition-all flex items-center justify-center gap-2">
+                                Send Message
+                                <span class="material-symbols-outlined">send</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-white/5 py-12 bg-slate-950">
+<div class="max-w-[1280px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2">
+<span class="text-xl font-black text-white">BHOOMI<span class="text-primary">.</span></span>
+</div>
+<p class="text-slate-500 text-sm">© 2024 Bhoomi Devnani. Crafted with precision.</p>
+<div class="flex items-center gap-6">
+<a class="text-slate-400 hover:text-white transition-colors text-sm font-bold uppercase tracking-widest" href="#">LinkedIn</a>
+<a class="text-slate-400 hover:text-white transition-colors text-sm font-bold uppercase tracking-widest" href="#">Github</a>
+<a class="text-slate-400 hover:text-white transition-colors text-sm font-bold uppercase tracking-widest" href="#">Dribbble</a>
+</div>
+</div>
+</footer>
+
+</body></html>
